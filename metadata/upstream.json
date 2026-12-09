@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/deepseek-ai/deepseek-harness",
+  "selected_tag": "dsh-v0.2.3-alpha.4",
+  "selected_commit": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
+  "commit_time_utc": "2026-12-05T12:54:56Z",
+  "default_branch_at_survey": "master",
+  "license": "MIT",
+  "survey_date": "2026-12-09",
+  "archive_url": "https://github.com/deepseek-ai/deepseek-harness/archive/refs/tags/dsh-v0.2.3-alpha.4.tar.gz",
+  "tag_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+  "commit_url": "https://github.com/deepseek-ai/deepseek-harness/commit/da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
+  "snapshot_scope": "curated learning subset preserving upstream relative paths"
+}
