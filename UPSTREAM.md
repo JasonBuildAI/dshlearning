@@ -24,7 +24,9 @@
 - 保留精选包的上游相对路径。
 - 保留包内源码、测试、README、locale 和包级配置。
 - 保留选定的中文与英文架构文档。
-- 新增中文总览、学习指南、来源元数据和哈希清单。
+- 新增 Cordis、Loader、Include、Group、HMR、Timer 与 Schemastery 七个 vendor 核心包。
+- 新增中文插件架构研究文档、学习指南、来源元数据和哈希清单。
+- 新增 `source/vendor/README.md` 说明精选包范围。
 - 未修改精选源码的内容。
 
 ## 恢复完整工程

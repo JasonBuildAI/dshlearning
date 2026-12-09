@@ -60,7 +60,8 @@
     "Cordis tutorial",
     "Cookbook",
     "selected subsystem documents",
-    "selected package README files"
+    "selected package README files",
+    "Cordis plugin architecture and runtime mechanism study"
   ],
   "retained_package_content": [
     "src",
@@ -76,5 +77,23 @@
     "release pipeline and root monorepo build configuration",
     "packages outside the Agent Harness learning path"
   ],
-  "build_status": "source-reading snapshot, use the upstream monorepo for a complete build"
+  "build_status": "source-reading snapshot, use the upstream monorepo for a complete build",
+  "selected_vendor_packages": [
+    "vendor/cordis",
+    "vendor/loader",
+    "vendor/include",
+    "vendor/group",
+    "vendor/hmr",
+    "vendor/timer",
+    "vendor/schemastery"
+  ],
+  "curated_repository_materials": [
+    "README.md",
+    "PLUGIN_ARCHITECTURE.md",
+    "LEARNING_GUIDE.md",
+    "source/vendor/README.md",
+    "metadata/upstream.json",
+    "metadata/selection.json",
+    "metadata/source-files.sha256"
+  ]
 }

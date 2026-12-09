@@ -1,6 +1,8 @@
 # DeepSeek Harness 学习指南
 
-这份指南围绕 `dsh-v0.2.3-alpha.4` 的源码组织。目标是从一个可运行的 Agent 组合出发，逐步建立对插件系统、生命周期、状态、工具和可替换能力的完整认识。
+这份指南围绕 `dsh-v0.2.3-alpha.4` 的源码组织，是 [PLUGIN_ARCHITECTURE.md](PLUGIN_ARCHITECTURE.md) 之后的扩展学习路线。
+
+先读主文档，建立 Profile -> Bundle -> Patch -> Loader -> Context/Fiber -> Service/Event 的全局模型。再按本文阶段阅读 Agent Loop、Session、Tools、LLM 和能力 seam。遇到插件生命周期、隔离、配置热更新或依赖释放问题时，回到主文档对应的源码章节。
 
 ## 全局模型
 
@@ -25,16 +27,22 @@ DeepSeek Harness 的核心学习价值在于，配置树、Agent 生命周期和
 - 这个事实在何时进入 Session 日志，又如何投影到模型请求。
 - 替换一个 Provider 后，哪些 Consumer 会随之改变。
 
-## 第一阶段 读懂组合方式
+## 第一阶段 读懂插件组合与启动
 
 阅读顺序如下。
 
-1. `source/packages/bundle/sdk-minimal/cordis.patch.yml`
-2. `source/packages/bundle/sdk-minimal/README.zh.md`
-3. `source/packages/bundle/base/cordis.patch.yml`
-4. `source/packages/boot/app-boot/src/profile.ts`
-5. `source/docs/architecture.zh.md`
-6. `source/docs/subsystems/boot.zh.md`
+1. [PLUGIN_ARCHITECTURE.md](PLUGIN_ARCHITECTURE.md)
+2. `source/vendor/cordis/src/context.ts`
+3. `source/vendor/cordis/src/fiber.ts`
+4. `source/vendor/cordis/src/reflect.ts`
+5. `source/vendor/loader/src/config/entry.ts`
+6. `source/vendor/include/src/patch.ts`
+7. `source/packages/bundle/sdk-minimal/cordis.patch.yml`
+8. `source/packages/bundle/sdk-minimal/README.zh.md`
+9. `source/packages/bundle/base/cordis.patch.yml`
+10. `source/packages/boot/app-boot/src/profile.ts`
+11. `source/docs/architecture.zh.md`
+12. `source/docs/subsystems/boot.zh.md`
 
 `cordis.patch.yml` 是学习全局结构的入口。`sdk-minimal` 的单个 insert 就是完整应用树，适合先在纸上画出服务依赖。随后对照 `base` 找出 Web、Headless、SDK 和 ACP 共享的产品基础。
 
